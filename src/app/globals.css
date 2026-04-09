@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sand:        #F5EDD8;
+  --sand-dark:   #E8D9BA;
+  --terra:       #C1603A;
+  --terra-light: #D97A52;
+  --terra-dark:  #9B4428;
+  --navy:        #1A2E4A;
+  --navy-mid:    #253D5E;
+  --navy-light:  #3D5A80;
+  --gold:        #D4A537;
+  --gold-light:  #E8BF62;
+}
+
+@layer base {
+  body { @apply bg-navy text-sand; }
+  * { @apply box-border; }
+}
+
+@layer utilities {
+  .font-arabic { font-family: 'Noto Sans Arabic', serif; }
+  .font-display { font-family: 'Cinzel', serif; }
+  .scrollbar-thin::-webkit-scrollbar { width: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-track { @apply bg-navy-mid/30; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply bg-gold/30 rounded-full; }
+}
+
+/* Smooth drawing cursor */
+canvas { cursor: crosshair; touch-action: none; }
+
+/* Arabic text direction */
+.rtl { direction: rtl; }
